@@ -1,0 +1,82 @@
+body{
+    background-color:#f0f4f8;
+}
+
+/* en tete et pied */
+.A{
+    background-color: #3498db;
+    text-align: center;
+    color: aliceblue;
+    height: 150px;
+    margin: -30px;
+    padding:25px;
+}
+.B{
+    background-color: #3498db;
+    text-align: center;
+    padding: 8px;
+    
+}
+.B p{
+  color:#fff ;
+}
+/* titre de page */
+h1{
+       font-family: 'Verdana', sans-serif;
+        font-size: xxx-large;
+        font-weight: bold;
+        text-align:center;
+
+}
+/* main */
+.corp{
+  
+    font-family: 'Verdana', sans-serif;
+    line-height: 30px;
+}
+/* titre des blog */
+h2{
+    color:#2c3e50 ;
+    font-family: 'Verdana', sans-serif;
+    text-align: center;
+    letter-spacing: 3px;
+    font-size:xx-large;
+}
+
+.blog{
+       background-color:#fff;
+       border-radius: 10px;
+       margin: 20px;
+       padding: 20px;
+}
+.blog p{
+    font-size: large;
+}
+
+#gris{
+    font-style: italic;
+    font-size: small;
+    color:gray;
+}
+
+p{
+    color: #333;
+   
+}
+
+.firstword{
+     text-decoration:underline;
+}
+
+.bare{
+    text-decoration: line-through;
+}
+
+.gras{
+    font-weight: bold;
+}
+
+
+
+
+
